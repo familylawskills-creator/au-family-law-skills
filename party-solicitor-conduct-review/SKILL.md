@@ -48,6 +48,7 @@ Identify from the appearances page, letterhead and headers who the solicitor is,
 1. **Whose lawyer.** The user's current solicitor, the user's former solicitor, or the other party's solicitor. This fixes which domains apply (Domains 1 to 5 are client-side only).
 2. **Solicitor or counsel on each occasion.** In-court conduct is attributed to whoever appeared. Counsel's conduct is reviewed against the Barristers Rules only where it bears on the solicitor (for example instructions given, or a failure to correct counsel's misstatement the solicitor knew to be wrong).
 3. **Legal Aid or private.** A Legal Aid NSW grant brings the Panel Service Agreement and Quality Standards into play as a separate complaint pathway, and changes the costs-disclosure analysis.
+4. **Status on the register.** Check the Law Society Register of Solicitors for the admission date and the practising certificate type. A solicitor on a supervised certificate is under the statutory condition in Uniform Law section 49 (18 months or 2 years of supervised legal practice). Identify the principal: section 34 makes each principal responsible for reasonable steps to ensure associates comply, and section 35 deems a principal to have contravened where the practice did and the principal permitted it or failed to prevent it. A supervision ground is a ground against a second, named lawyer and must be lodged as such (see Appendix B, "Naming every respondent").
 
 ### Step 4: Cross-reference against the framework
 
@@ -67,7 +68,7 @@ Pay particular attention to the conduct most often found and most often missed:
 - Statements to the court about what a document, report or affidavit says that the document does not support, and no correction when it becomes apparent (ASCR rules 19.1 to 19.3).
 - Binding authority or legislation against the solicitor's position, which the other side has not raised, left undisclosed (ASCR rules 19.6 to 19.8), including the 2023 and 2024 Family Law Amendment Acts.
 - Allegations of family violence, abuse or serious misconduct put in an affidavit or in cross-examination without a proper evidential basis (ASCR rules 21.1 to 21.4, 32).
-- Financial disclosure incomplete, late or absent despite the continuing duty (Rules rule 6.01; FLA section 71B; Rules rule 6.06 undertaking), and material first produced at the hearing.
+- Financial disclosure incomplete, late or absent despite the continuing duty (Rules rule 6.01; FLA section 71B only where the proceedings were instituted on or after 10 June 2025; Rules rule 6.06 undertaking), and material first produced at the hearing.
 - Documents obtained by disclosure or subpoena used for a purpose outside the proceedings (the Harman undertaking; Hearne v Street), or the publication of proceedings identifying a party or child (FLA section 114Q, formerly section 121).
 - A party's solicitor who never gave the mandatory information about non-court family services and the parenting-plan option (FLA sections 12E, 60D, 63DA), or never filed a genuine steps certificate or completed pre-action procedures (Rules rule 4.01 and Schedule 1).
 - Costs disclosure not given, or not updated when the estimate changed substantially (Uniform Law sections 174 and 178), bills rendered without the required notification (section 192), or trust money applied to costs without authority (section 144, General Rules).
@@ -116,6 +117,9 @@ Deliverable format follows the user's stated preferences. Unless the user asks f
 - **Confusing counsel with the solicitor.** Attribute in-court conduct to whoever was on their feet; the solicitor's accountability for counsel is a separate and narrower point.
 - **Applying today's rule to yesterday's conduct.** Use the compilation in force at the date of the conduct; the ASCR changed on 1 July 2026 and the Family Law Act on 6 May 2024 and 10 June 2025.
 - **Inflating seriousness.** A single lapse is section 296, not section 297. Say which and why.
+- **Over-estimating a complaint about the other side's lawyer.** Read "Prospects: the other side's lawyer" in Appendix B and give the user the likely outcome before drafting. A well-documented ground can still be closed at preliminary assessment without the lawyer being asked to respond.
+- **Two lawyers in one complaint.** A supervision or principal ground is a separate respondent. Lodge and track it separately (Appendix B, "Naming every respondent").
+- **Citing the wrong Uniform Law section.** Itemised bills are s 187, not s 194. Non-compliance with a notice is s 298(h), not s 298(f). Withdrawal of trust money is s 144; holding and disbursing is s 138. There is no client-confidentiality section; s 468 is witness non-compellability.
 - **Over-counting.** One act can breach several provisions; report it once with all the provisions, not three times.
 - **Quoting guidelines as binding.** The Law Society and Family Law Section best-practice guidelines and the Legal Aid Quality Standards are practice standards, not rules. Frame each accordingly.
 
@@ -154,12 +158,17 @@ Legend: **UL** = Legal Profession Uniform Law (NSW); **GR** = Legal Profession U
 | 2.6 | Costs agreement in writing; no contingency fee | UL ss 180, 181, 183 | D | Uplift or conditional fee in a family law matter |
 | 2.7 | Bills carry the prescribed notification of rights; interim bills identified | UL s 192; GR r 73 | D | Bills without the notice; "final" bill followed by further bills |
 | 2.8 | Legal Aid matters: comply with the Panel Service Agreement on disclosure, contributions and reporting | LA | D | Client charged privately for work covered by the grant |
+| 2.9 | Not act in a way that unnecessarily increases the client's costs; avoid unnecessary delay | UL s 173 | D/T | Adjournments, duplicated work or repeated correspondence that added cost without purpose |
+| 2.10 | Before a litigious matter is settled, disclose a reasonable estimate of the costs payable on settlement and of any contribution from another party | UL s 177 | D | Consent orders or a property settlement signed with no written costs estimate first |
+| 2.11 | On reasonable request give a free written progress report of costs to date; no charge for preparing a bill; bill signed by or nominating a responsible principal | UL ss 190, 191, 188 | D | Request for costs to date ignored; fee charged for the bill; no responsible principal named |
+| 2.12 | If another law practice or counsel is retained, disclose that practice's basis of charging and estimate as well | UL s 175 | D | Counsel briefed with no disclosure of counsel's fees |
+| 2.13 | No recovery proceedings until a compliant bill has been given and 30 days have passed, or while a costs dispute is before the regulator | UL s 194 | D | Statement of claim or statutory demand for fees inside 30 days or during an OLSC costs dispute |
 
 ### Domain 3: Trust money (client-side only)
 
 | # | Obligation | Source | Obs. | What breach looks like |
 |---|---|---|---|---|
-| 3.1 | Trust money held in a general trust account; withdrawn only as authorised; costs withdrawn only after a bill or written authority | UL Pt 4.2 (ss 128 to 158, esp. ss 136, 138, 144); GR Pt 4.2 (esp. r 42) | D | Funds applied to costs before a bill or without authority |
+| 3.1 | Trust money held in a general trust account; withdrawn only as authorised; costs withdrawn only after a bill or written authority | UL Pt 4.2 (ss 127 to 168, esp. s 135 deal with trust money only as the Law and Rules allow, s 137 deposit, s 138 hold and disburse only on the person's direction, s 144 withdrawal including for costs); GR Pt 4.2 (esp. r 42) | D | Funds applied to costs before a bill or without authority |
 | 3.2 | Trust records and statements kept and provided; irregularities reported | UL ss 147, 154; GR rr 35 to 61 | D | No trust statement despite money held; unexplained entries |
 | 3.3 | Settlement funds disbursed as ordered or agreed, promptly | ASCR 4.1.3; UL Pt 4.2 | D | Proceeds held for weeks without reason |
 
@@ -170,7 +179,7 @@ Legend: **UL** = Legal Profession Uniform Law (NSW); **GR** = Legal Profession U
 | 4.1 | No conflict between duties to two or more current clients | ASCR 11 | D/T | Acting for both parties, or a party and a relative or company, in the same or related matter |
 | 4.2 | Not act against a former client where the solicitor holds material confidential information | ASCR 10 | D/T | Previously acted for the other party or the family; no information barrier; no consent |
 | 4.3 | No conflict with the solicitor's own interests | ASCR 12 | D | Advice shaped by fee recovery; personal relationship with the other side |
-| 4.4 | Confidentiality of client information, during and after the retainer | ASCR 9; UL s 468 | T/D | Client information disclosed without authority or compulsion |
+| 4.4 | Confidentiality of client information, during and after the retainer | ASCR 9 (the Uniform Law has no client-confidentiality section: s 462 binds regulators and their staff, s 468 is witness non-compellability; do not cite either against a solicitor) | T/D | Client information disclosed without authority or compulsion |
 | 4.5 | Not act as a material witness except in limited circumstances | ASCR 27 | T | Solicitor swears a contested affidavit of fact and continues to appear |
 | 4.6 | Independence; no compromise to integrity | ASCR 4.1.4; 17.1 | T | Mouthpiece for allegations the solicitor knows lack basis |
 
@@ -183,7 +192,7 @@ Legend: **UL** = Legal Profession Uniform Law (NSW); **GR** = Legal Profession U
 | 5.3 | Advise on and comply with pre-action procedures and genuine steps | R 4.01; Sch 1; FLA s 60I | T/D | No genuine steps certificate; no s 60I certificate or exemption |
 | 5.4 | Consent orders and settlement: advise on effect; terms reflect instructions; s 90G/90UJ certificate for a BFA | FLA ss 90G, 90UJ; ASCR 7.1 | D | BFA signed without the independent advice statement; consent orders not matching instructions |
 | 5.5 | Advocate's immunity: in-court connected work immune from negligence; advice leading to settlement is not | D'Orta-Ekenaike; Attwells; Kendirjian | n/a | Record which side of the line a negligence finding falls |
-| 5.6 | Supervise staff and keep adequate records | ASCR 37; UL s 34 | D | Unsupervised work by unqualified staff; no file notes |
+| 5.6 | Supervise staff and keep adequate records | ASCR 37; UL ss 34, 35, 49 | D | Unsupervised work by unqualified staff; no file notes |
 
 ### Domain 6: Duty to the court, honesty and candour (any solicitor)
 
@@ -216,7 +225,7 @@ Legend: **UL** = Legal Profession Uniform Law (NSW); **GR** = Legal Profession U
 
 | # | Obligation | Source | Obs. | What breach looks like |
 |---|---|---|---|---|
-| 8.1 | Full and frank disclosure of all documents relevant to an issue, continuing until finalised | R 6.01; R 6.02 to 6.06; FLA s 71B and s 90RI (from 10 June 2025) | T/D | Bank, superannuation, company and trust documents missing or produced only under subpoena |
+| 8.1 | Full and frank disclosure of all documents relevant to an issue, continuing until finalised | R 6.01; R 6.02 to 6.06; FLA s 71B and s 90RI (proceedings instituted from 10 June 2025 only) | T/D | Bank, superannuation, company and trust documents missing or produced only under subpoena |
 | 8.2 | Financial statement and undertaking as to disclosure filed; undertaking honoured | R 6.06; R 6.07 | T/D | Undertaking signed while documents known to exist are withheld |
 | 8.3 | Parenting: disclose relevant medical, school, police and child protection documents | R 6.01 | T/D | Reports withheld then relied on at hearing |
 | 8.4 | Serve every filed document on every other party, including the ICL, within time and by a permitted method | R 2.27; R Pt 2.7 | T | Case outline served minutes before the listing; ICL not served |
@@ -247,7 +256,7 @@ Legend: **UL** = Legal Profession Uniform Law (NSW); **GR** = Legal Profession U
 | 10.3 | Documents in approved form; affidavits confined to admissible evidence; outlines filed when directed | R 5.08 to 5.12; R 2.03; practice directions | T | Affidavit mostly opinion and hearsay; outline not filed |
 | 10.4 | Comply with the Central Practice Direction and the parenting or financial practice direction in force | PD (check currency) | T | Procedural steps ignored |
 | 10.5 | Legal Aid grant conditions observed; extension sought before work beyond the grant | LA | D | Work outside the grant; client billed privately |
-| 10.6 | Deal honestly and promptly with the regulator | ASCR 43; UL Pt 5.4 | D | Relevant only after a complaint is lodged |
+| 10.6 | Deal honestly and promptly with the regulator | ASCR 43; UL ss 371, 466(6), 298(h) | D | Relevant only after a complaint is lodged |
 
 ### Observability guide
 
@@ -274,7 +283,11 @@ The Legal Profession Uniform Law is Schedule 1 to the Legal Profession Uniform L
 | Unsatisfactory professional conduct | s 296 | Conduct in connection with the practice of law that falls short of the standard of competence and diligence a member of the public is entitled to expect of a reasonably competent lawyer | A single costs-disclosure failure; a missed deadline; a careless misstatement corrected late; discourtesy |
 | Professional misconduct | s 297 | (a) UPC involving a **substantial or consistent** failure to reach or maintain a reasonable standard of competence and diligence; or (b) conduct, whether in connection with practice or not, that would justify a finding that the lawyer is **not a fit and proper person** | Knowingly misleading the court; trust defalcation; acting in a conflict for gain; a pattern of disclosure failures; dishonesty to the regulator |
 
-Section 298 lists conduct **capable of** constituting either category: contravention of the Uniform Law or Uniform Rules; charging more than a fair and reasonable amount; conviction for a serious, tax or dishonesty offence; insolvency; failing to comply with a compensation order; failing to comply with a requirement to provide information or documents (s 298(f)).
+Section 298 lists conduct **capable of** constituting either category. Cite the paragraph: (a) contravention of the Uniform Law; (b) contravention of the Uniform Rules (this is the paragraph for any ASCR breach); (c) contravention of the Application Act; (d) charging more than a fair and reasonable amount; (e) conviction for a serious offence, a tax offence or an offence of dishonesty; (f) insolvency under administration; (g) disqualification from managing a corporation; (h) failure to comply with the requirements of a notice under the Law or Rules (for example a section 371 notice); (i) failure to comply with a tribunal order; (j) failure to comply with a compensation order.
+
+Other sections that say in terms that a contravention is capable of being UPC or PM, and against whom: s 34(2) (principal's failure of responsibility); s 35(2) (principal deemed to have contravened); s 178(1)(d) (costs non-disclosure: any principal and any associate involved); s 207 (overcharging: the responsible principal for the bill under s 188 and each associate involved in giving it); s 290(3) (non-compliance with a consumer-matter order); s 466(6) (non-compliance with a s 371 requirement).
+
+Section 296 is confined to conduct "in connection with the practice of law". Section 297(1)(b) reaches conduct outside practice. Section 262 applies Chapter 5 to acts and omissions and to former practitioners for conduct while they held a certificate.
 
 **Classification rule.** A single lapse is s 296 unless it involves dishonesty, breach of trust obligations or knowing deception of the court, in which case s 297(b) is open. A pattern (three or more instances of the same failure, or failures across several domains) is s 297(a). State the limb and why in one sentence. Never write "professional misconduct" without naming the limb.
 
@@ -290,24 +303,34 @@ Section 298 lists conduct **capable of** constituting either category: contraven
 | ss 180 to 183 | Costs agreements: writing, acceptance, conditional agreements, uplift; contingency fees prohibited (s 183) | |
 | s 185 | Contravening costs agreement void | |
 | s 192 | Bills with the prescribed notice of rights (GR r 73); interim bills | |
-| s 194 | Itemised bill: request within 30 days; provide within 21 days | Use before a costs assessment |
-| Pt 4.3 Div 7 (ss 198 to 205) | Costs assessment within 12 months of the bill (extendable); assessor may refer conduct to the regulator | Pathway for billing complaints |
+| s 173 | Must not act in a way that unnecessarily increases costs; avoid unnecessary delay | Pairs with FCFCOA Act s 67 on the client side |
+| s 175 | Disclosure where another law practice (including counsel) is retained | |
+| s 177 | Before settlement of a litigious matter: estimate of costs payable and of contributions from another party | Consent orders and property settlements |
+| s 187 | Itemised bill: request within 30 days after the costs become payable; practice must comply within 21 days | Use before a costs assessment. (Not s 194.) |
+| s 188 | Bill signed by, or nominating, a responsible principal; if none, every principal is responsible | Identifies who answers for overcharging under s 207 |
+| s 190, s 191 | Free written progress report of costs on reasonable request; no charge for a bill | |
+| s 193 | Interim bills may be assessed then or with the final bill | |
+| s 194 | No recovery proceedings without a compliant bill, within 30 days of the bill or itemised bill, or while a costs dispute is before the regulator | |
+| s 207 | Overcharging is capable of being UPC or PM by the responsible principal and each associate involved | |
+| Pt 4.3 Div 7 (ss 196 to 205; application s 198; s 197 bars assessment of costs already in a Chapter 5 costs dispute unless the regulator could not resolve it; s 202 assessor may refer unfair costs and must refer possible UPC or PM) | Costs assessment within 12 months of the bill (extendable); assessor may refer conduct to the regulator | Pathway for billing complaints |
 | GR r 72A | Written estimate updates on significant change | |
 
 ### Trust money
 
 | Provision | Content |
 |---|---|
-| ss 129, 136 | Trust money deposited in a general trust account and held exclusively for the person entitled |
-| s 138 | Withdrawal only as authorised; GR r 42 lists authorised purposes, including costs only after a bill and the required period, or with written authority |
-| s 144 | Protection of trust money |
+| s 129 | Meaning of trust money (includes money received on account of costs in advance) |
+| s 135 | Trust money dealt with only in accordance with the Law and the Uniform Rules |
+| ss 136, 137 | General trust account maintained; trust money deposited as soon as practicable |
+| s 138 | Held exclusively for the person on whose behalf it was received; disbursed only on that person's direction; accounted for as the Rules require |
+| s 144 | Withdrawal of trust money: only by cheque or EFT; for the practice's costs only if the procedures in the Uniform Rules are complied with (GR r 42: after a bill and the required period, or with written authority) |
 | s 147 | Trust records; GR Pt 4.2 (rr 35 to 61) prescribe ledgers, receipts, statements and reconciliation |
 | s 148 | Deficiency in a trust account is an offence |
 | s 154 | Reporting irregularities |
 
 ### Complaint pathways (NSW), kept distinct in the report
 
-1. **OLSC**, Uniform Law Pt 5.2 and Ch 5. Consumer matter (costs disputes under $100,000, communication, delay: s 269), disciplinary matter (s 270), or both. Time limit 3 years from the conduct (s 272), extendable. Powers: investigation (Pt 5.4); requirement to provide information and documents (s 371; non-compliance is itself conduct under s 298(f)); determination (s 299: caution, reprimand, apology, redo work, training, fine up to $25,000); proceedings in NSWCATOD (s 300). The OLSC may refer a solicitor matter to the Law Society of NSW.
+1. **OLSC**, Uniform Law Chapter 5 (ss 260 to 321). Consumer matter (s 269: only about legal services provided **to the complainant**, so never available against the other side's lawyer), disciplinary matter (s 270), or both (s 268). Time limit 3 years from the conduct (s 272(1)), waivable. A costs dispute must be lodged within 60 days after the costs become payable, or 30 days after an itemised bill requested under s 187 is provided, with a further 4 months at the regulator's discretion (s 272(2), (3)). Costs disputes are dealt with only where the total bill is under $100,000, or the amount in dispute is under $10,000 (s 291); binding determination only under $10,000 (s 292). Powers: investigation (s 282, Part 5.2 Division 4); requirement to produce documents and information (s 371, in Chapter 7; privilege and liens are no excuse, s 466(2); non-compliance is conduct under s 298(h) and s 466(6)); determination of UPC (s 299: caution, reprimand, apology, redo work or reduce fees, training or supervision, fine up to $25,000, recommendation of a certificate condition); proceedings in NSWCATOD (s 300; orders s 302; costs s 303). Compensation orders up to $25,000 need proven loss (ss 306 to 309). The Commissioner may delegate Chapter 5 functions to the Law Society (ss 405, 406) and may take a matter back from the delegate and decide it afresh (s 411).
 2. **Costs assessment**, Uniform Law Pt 4.3 Div 7 and the Application Act Pt 7: application within 12 months of the bill. Needs no misconduct; an unreasonable-costs finding may be referred to the OLSC.
 3. **Legal Aid NSW**, Private Lawyer Quality Standards Unit, for a panel lawyer: breach of the Panel Service Agreement and Quality Standards. Audit, training, panel removal.
 4. **The court**: costs against the lawyer personally (Act s 69; FLA s 117; R Pt 12), compliance orders, strike-out, appeal ground.
@@ -315,9 +338,46 @@ Section 298 lists conduct **capable of** constituting either category: contraven
 
 A Rules breach supports (4) and may support (1); only a Uniform Law or ASCR breach supports (1); (2) needs only unreasonableness; (5) needs loss.
 
+### How a complaint moves through Chapter 5 (read before estimating prospects)
+
+| Stage | Section | What it means for the complainant |
+|---|---|---|
+| Making | ss 265 to 267 | Any person may complain. The complaint must be in writing, identify the complainant, **identify the lawyer or law practice complained about**, and describe the conduct. A complaint can be about a lawyer, a law practice, or both (note to s 265) |
+| Preliminary assessment | s 276 | Mandatory. Not bound by the rules of evidence. The regulator may ask the complainant, respondent or anyone else for information |
+| Closure | s 277 | May close "without further consideration of its merits" on ten grounds: (a) vexatious, misconceived, frivolous or lacking in substance; (b) out of time; (c) no or inadequate response to a request for information; (d) already investigated; (e) better dealt with by police or another body; (f) a s 82(4) recommendation already made; (g) subject of civil proceedings, **except so far as it is a disciplinary matter**; (h) regulator "forms the view that the complaint requires no further investigation", except so far as it is a consumer matter; (i) no power; (j) public interest. No investigation needed (s 277(3)). No right to be heard first (s 277(4)). Part of a complaint may be closed (s 277(5)) |
+| Notice to the lawyer | ss 279 to 281 | Mandatory only once the regulator decides to investigate, or before a determination. A complaint closed at preliminary assessment may never be put to the lawyer |
+| Investigation | ss 282, 283; Ch 7 | Whole or part; scope may be extended to conduct revealed |
+| Determination | ss 299, 300 | Before a s 299 determination the complainant is given the proposed determination and may make written submissions (s 299(2)) |
+| Finality | s 312 | A determination is final except as Part 5.6 provides |
+| Internal review | s 313 | "At its absolute discretion". The test is in s 313(2): "whether the decision was dealt with appropriately and whether the decision was based on reasonable grounds". Outcomes in s 313(3): confirm, make a new decision, or refer back to the original decision-maker. OLSC policy: request in writing within 30 days of the decision letter, identifying the defect; it is not a re-investigation |
+| Tribunal review | s 314 | **Respondent only**, and only for a s 299 determination or a compensation order over $10,000. A complainant has no tribunal review of a closure or of a refusal to review |
+| Regulator's duties | ss 315 to 319 | Duty to deal with all complaints properly made (s 315); to exercise discretions fairly having regard to both parties and the public interest (s 316); to be efficient and expeditious (s 317); to give written notice of a closure, determination or review decision "as soon as practicable" with "a statement of reasons" (s 318); procedural fairness applies to the extent not inconsistent with the Law (s 319) |
+| Privilege | s 321 | A client who complains about their own lawyer is taken to waive privilege to the extent needed to deal with the complaint. Warn the user before a client-side complaint |
+
+### Naming every respondent
+
+A ground against a second lawyer (the supervising principal under ss 34 and 35 or ASCR rule 37, a partner who signed the bill, a successor solicitor) is a complaint about a different person. The OLSC records and refers complaints lawyer by lawyer. Where one letter complains about a solicitor and the supervising principal together, the acknowledgement or referral can name only the first lawyer. The delegate then says it cannot consider the second lawyer because only the first was referred, and the ground against the second lawyer is never assessed by anyone.
+
+So: lodge one complaint form per lawyer, or head the letter with each lawyer as a separately numbered respondent and ask in the first request that each be recorded and acknowledged by name. When the acknowledgement or referral letter arrives, check its heading against the respondents the same day and write at once if one is missing. Do not wait for allocation.
+
+### Prospects: the other side's lawyer
+
+Be candid before drafting. A complaint by a party about what the opposing lawyers said or filed is the category most often closed at preliminary assessment under s 277(1)(h) or (a), usually on the reasoning that a dispute about submissions and evidence is for the court and that a lawyer acting for the other party will say things adverse to the complainant. That can happen within days of the acknowledgement, on a complaint with many enclosures and pinpointed transcript references, and without the lawyer being asked to respond. Do not give an estimate of "about even" or better for a complaint in this category unless one of the features below is present.
+
+A complaint in this category has realistic prospects only where one or more of these is present, and the report should say which:
+
+- a finding, criticism or costs order by the court itself about the lawyer's conduct (FCFCOA Act s 69; the judgment or orders are then the primary enclosure);
+- a breach that needs no weighing of evidence: an undertaking not honoured, direct contact with a represented party (ASCR 33), a threat (ASCR 34), a document served late on its face, a filed document contradicted by the same lawyer's own later filed document;
+- a continuing failure after the proceedings ended, so "the court can deal with it" has no answer (ASCR 19.2 where the lawyer later put the true position in writing and never corrected the record);
+- conduct of the solicitor personally (a letter, an affidavit sworn or witnessed, a certificate signed), not a submission made by counsel on instructions the complainant cannot see.
+
+Where counsel made the submission and the complainant cannot see the instructions, classify the solicitor's part as **Concern** with a s 371 next step, not **Breach**, and tell the user the likely outcome is closure. If the conduct was raised with the court at the time and the court ruled, say what the court did: a regulator will treat an issue the court resolved without criticism as resolved.
+
+If closed, the only step is a s 313 request framed on the s 313(2) test (not dealt with appropriately; not based on reasonable grounds), limited to defects visible on the face of the decision: a respondent or ground not dealt with (s 315), reasons that do not address a ground (s 318(2)), a reason that describes a different complaint from the one made. Expect up to six months and a low success rate. Do not advise judicial review.
+
 ### What a complaint to the OLSC needs
 
-In writing, identifying the lawyer, the conduct, the dates and the documents; the complaint-letter-format skill governs layout. For each ground: document and pinpoint; what the lawyer had at the time; the provision; the category (s 296 or s 297 and limb); outcome sought (s 371 investigation, s 299 determination, s 300 referral, or a costs order). Where a fact is in the lawyer's file, say so and ask the Commissioner to obtain it under s 371.
+In writing, identifying the lawyer, the conduct, the dates and the documents; the complaint-letter-format skill governs layout. For each ground: document and pinpoint; what the lawyer had at the time; the provision; the category (s 296 or s 297 and limb, with the s 298 paragraph); outcome sought (investigation under s 282 with a s 371 notice, s 299 determination, s 300 proceedings, or a costs order). Ask in terms that the complaint be investigated rather than closed under s 277, and that each named respondent be recorded. Where a fact is in the lawyer's file, say so and ask the Commissioner to obtain it under s 371.
 
 ## Appendix C: ASCR 2015 key rules
 
@@ -435,7 +495,7 @@ Cite as "section 67 of the Federal Circuit and Family Court of Australia Act 202
 | r 5.16 † | Interim hearings: time limits; documents relied on |
 | r 6.01 to 6.05 | Full and frank disclosure of all information relevant to an issue, timely, from pre-action until finalised; undisclosed documents not relied on without leave |
 | r 6.06 | Undertaking as to disclosure before the first court event; breach is contempt |
-| r 6.07 to 6.10 † | Financial statement; financial disclosure (with FLA s 71B and s 90RI from 10 June 2025) |
+| r 6.07 to 6.10 † | Financial statement; financial disclosure (with FLA s 71B and s 90RI for proceedings instituted from 10 June 2025) |
 | r 6.27 to 6.38 † | Subpoenas: legitimate forensic purpose; not oppressive; served on parties; material used only for the proceeding |
 | r 7.03 to 7.20 | Single expert: joint instructions; communication only as permitted; no other expert without leave |
 | r 8.10 † | Children not called or sworn without leave |
@@ -490,7 +550,7 @@ Compilation No. 101 (10 June 2025) unless the currency check says otherwise; use
 
 | Provision | Content | Breach looks like |
 |---|---|---|
-| s 71B (married), s 90RI (de facto), from 10 June 2025 | Statutory duty of full and frank financial disclosure; non-disclosure considered in orders and costs | Cite the Act for conduct on or after 10 June 2025; Rules only before |
+| s 71B (married), s 90RI (de facto), from 10 June 2025 | Statutory duty of full and frank financial disclosure; non-disclosure considered in orders and costs | Applies only to proceedings instituted on or after 10 June 2025 (Attorney-General's Department guidance; confirm against the transitional provisions of the Family Law Amendment Act 2024). The test is when the proceedings started, not when the conduct happened. For proceedings instituted earlier, cite Rules r 6.01 even for conduct after 10 June 2025 |
 | s 79(4), (5); s 90SM(4) | Effect of family violence on contributions and economic circumstances (from 10 June 2025) | Not pleaded or evidenced where instructions support it |
 | s 90G, s 90UJ | Financial agreement binding only with independent legal advice from a practitioner who signs the statement | Certificate without advice; both parties advised by one practitioner |
 | s 90K, s 90UM | Setting aside: fraud, non-disclosure, unconscionable conduct, impracticability | |
@@ -507,7 +567,7 @@ Pt VII Div 10A (children's contact services accreditation); Pt XI Div 1A (protec
 
 - Before 6 May 2024: old s 60CC and s 61DA presumption; s 121 not s 114Q.
 - 6 May 2024 to 9 June 2025: FLAA 2023 in force; new s 60CC; s 114Q; no statutory financial disclosure duty (Rules r 6.01 only).
-- On or after 10 June 2025: FLAA 2024 in force; s 71B and s 90RI; family violence in property; protected confidences; children's contact services.
+- On or after 10 June 2025: FLAA 2024 in force; s 71B and s 90RI (only for proceedings instituted on or after that date); family violence in property; protected confidences; children's contact services.
 
 ## Appendix F: case law
 
@@ -536,7 +596,7 @@ Cite with the medium-neutral citation; run one targeted search for anything newe
 
 | Standard | Current version | Last change | Where to check |
 |---|---|---|---|
-| Legal Profession Uniform Law (NSW) | Current NSW consolidation | 2024 to 2026 amendments on AML/CTF reporting; ss 172 to 205, 296 to 300, 371 unchanged in substance | legislation.nsw.gov.au; legalservicescouncil.org.au |
+| Legal Profession Uniform Law (NSW) | In-force version dated 1 July 2022 (act-2014-16a) | Every Uniform Law section cited in this skill was checked against the legislation.nsw.gov.au XML of the in-force version downloaded 1 December 2026. That file shows no amendment after 1 July 2022; an earlier note here about 2024 to 2026 AML/CTF amendments was not supported by it and has been removed. Sections checked: 34, 35, 49, 129, 135 to 138, 144, 147, 148, 154, 172 to 178, 180 to 194, 196 to 207, 262, 265 to 283, 290 to 293, 296 to 303, 306 to 309, 312 to 321, 371, 405, 406, 411, 462, 466, 468 | legislation.nsw.gov.au/view/html/inforce/current/act-2014-16a; legalservicescouncil.org.au |
 | Uniform General Rules 2015 | Current compilation | Check rr 42, 72, 72A, 73 | legislation.nsw.gov.au sl-2015-0242 |
 | ASCR 2015 | 1 July 2026 to date | Amendment Rules 2026 (NSW SI 2026 No 276): rr 8 and 13; previous version 9 Aug 2024 | legislation.nsw.gov.au sl-2015-0244; lawcouncil.au |
 | Barristers Rules 2015 | 4 March 2022 to date | No amendment since | legislation.nsw.gov.au sl-2015-0243 |
@@ -563,8 +623,8 @@ Report in one line if nothing has changed ("Standards verified current as at [da
 - Solicitor conduct before 1 July 2026: ASCR 9 Aug 2024 version (court, opponent and allegation rules identical).
 - Before 6 May 2024: old s 60CC and s 61DA; s 121 not s 114Q.
 - 6 May 2024 to 9 June 2025: FLA C98 to C100; Rules C03; no statutory financial disclosure duty.
-- On or after 10 June 2025: FLA C101; Rules C04; s 71B and s 90RI.
-- OLSC complaints: 3 years from the conduct (s 272); costs assessment: 12 months from the bill (s 198).
+- On or after 10 June 2025: FLA C101; Rules C04; s 71B and s 90RI, but only for proceedings instituted on or after that date. Check the filing date of the proceedings first.
+- OLSC complaints: 3 years from the conduct (s 272(1)); costs dispute to the OLSC: 60 days after the costs become payable, or 30 days after an itemised bill is provided (s 272(3)); itemised bill request: 30 days (s 187); costs assessment: 12 months from the bill (s 198(3)); internal review request: 30 days from the decision letter (OLSC policy under s 313).
 
 ## Appendix H: report template
 
