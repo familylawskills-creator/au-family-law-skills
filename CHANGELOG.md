@@ -2,6 +2,27 @@
 
 Changes to the skills in this repository, newest first.
 
+## 1 December 2026
+
+### icl-transcript-review
+- **Corrected the Guidelines paragraph numbers.** The paragraph finder (`references/icl_guidelines_2024_key_paras.md`) was rebuilt from the published Guidelines for Independent Children's Lawyers (updated 2024). The earlier file used numbers that did not match the published text. About thirty citations in the compliance framework, the skill file, the report template and the case notes were corrected to match. Examples: family violence and risk is 5.3 and 5.6 (was 7.5); the s 102NA duty is 5.7 (was 7.5.3); discharge is 7.7.1 (was 7.14); cross-examination is 7.12.8 (was 7.9.2); consent orders are 7.11.4 and 7.12.10 (was 7.12.2).
+- Costs: s 117 replaced with s 114UC (costs of the independent children's lawyer) and s 114UB (costs generally) for 10 June 2025 onward.
+- Added notes that the Guidelines still say "Division 12A" and "Regulation 7 Family Consultant", with the current names.
+- If you used this skill before 1 December 2026, re-check any Guidelines paragraph number in the result.
+
+### party-solicitor-conduct-review
+- New step: check the solicitor's status on the register and identify the supervising principal (Uniform Law ss 34, 35, 49).
+- New costs rows and table entries: ss 173, 175, 177, 187, 188, 190, 191, 193, 194, 207.
+- Corrected Uniform Law citations: itemised bills are s 187 (was s 194); non-compliance with a notice is s 298(h) (was s 298(f)); trust money sections restated; s 468 removed as a confidentiality source.
+- New section on how a complaint moves through Chapter 5, from making to internal review (ss 265 to 321).
+- New sections "Naming every respondent" and "Prospects: the other side's lawyer", with a plain statement of when such a complaint is likely to be closed without investigation.
+- Sections 71B and 90RI (statutory disclosure duty) now stated to apply only to proceedings instituted on or after 10 June 2025.
+- Time limits expanded: costs disputes, itemised bills, costs assessment, internal review.
+
+### family-orders-compliance-check
+- Added s 70NADA (burden of proof for reasonable excuse) and s 70NAE (standard of proof).
+- Costs reference updated: s 117 became s 114UB on 10 June 2025.
+
 ## 27 November 2026
 
 **single-expert-report-review**
