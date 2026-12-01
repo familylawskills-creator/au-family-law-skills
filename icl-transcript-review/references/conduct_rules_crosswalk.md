@@ -35,6 +35,6 @@ Conduct before 1 July 2026 by a solicitor is judged under the 9 Aug 2024 version
 
 1. **Legal Aid NSW** — Private Lawyer Quality Standards Unit: breach of the Legal Aid NSW Panel Service Agreement / Quality Standards (which incorporate the ICL Guidelines). Outcome: audit, training, panel removal. Does not require a Uniform Law breach.
 2. **OLSC (NSW)** — complaint under the Legal Profession Uniform Law Pt 5.2 for unsatisfactory professional conduct or professional misconduct; must be made within 3 years of the conduct (extendable). Grounds: conduct rules above; s 296–297 Uniform Law definitions.
-3. **The court** — raise the conduct in submissions or an application (discharge of the ICL under r 3.11; costs under s 117; appeal ground where the ICL's failure caused a miscarriage, e.g. s 68LA(5D) not addressed before final orders).
+3. **The court** — raise the conduct in submissions or an application (discharge of the ICL under r 3.11; costs under s 114UB (s 117 before 10 June 2025); appeal ground where the ICL's failure caused a miscarriage, e.g. s 68LA(5D) not addressed before final orders).
 
 Keep the three distinct in the report: a Guidelines shortfall supports (1) and may support (3); only a conduct-rule breach supports (2).
