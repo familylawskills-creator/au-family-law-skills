@@ -1,13 +1,13 @@
 # Currency baseline and verification procedure
 
-**Baseline date: 27 October 2026.** Everything below was checked on that date. Re-verify at the start of every review; the procedure takes four quick searches.
+**Baseline date: 27 October 2026. Guidelines paragraph numbers and the costs sections re-checked 1 December 2026.** Everything below was checked on that date. Re-verify at the start of every review; the procedure takes four quick searches.
 
 ## Known-good versions
 
 | Standard | Current version | Last change | Where to check |
 |---|---|---|---|
-| Family Law Act 1975 (Cth) — s 68LA and Pt VII | Compilation No. 101, 10 June 2025 (C2025C00341) | s 68LA(5A)–(5D) inserted by Family Law Amendment Act 2023 (No 87/2023) Sch 4, commenced **6 May 2024**. Family Law Amendment Act 2024 commenced **10 June 2025** (property/finance, costs, protected confidences, children's contact services) — did **not** amend s 68LA. No Family Law Amendment Bill affecting Pt VII introduced since. | legislation.gov.au/C2004A00275/latest (versions tab) |
-| Guidelines for Independent Children's Lawyers | "Updated 2024" (FCFCOA published 23 Oct 2024; FCWA page 1 Nov 2024) | Supersedes the 2013 edition. | fcfcoa.gov.au/fl/pubs/icl-guidelines |
+| Family Law Act 1975 (Cth) — s 68LA and Pt VII | Compilation No. 101, 10 June 2025 (C2025C00341) | s 68LA(5A)–(5D) inserted by Family Law Amendment Act 2023 (No 87/2023) Sch 4, commenced **6 May 2024**. Family Law Amendment Act 2024 commenced **10 June 2025** (property/finance, costs moved from s 117 to Part XIVC ss 114UA to 114UE, evidence provisions moved from Division 12A of Part VII to Division 4 of Part XI, protected confidences, children's contact services) — did **not** amend s 68LA. No Family Law Amendment Bill affecting Pt VII introduced since. | legislation.gov.au/C2004A00275/latest (versions tab) |
+| Guidelines for Independent Children's Lawyers | "Updated 2024" | Supersedes the 2013 edition. Paragraph numbers in this skill were corrected against the web page on 1 December 2026. | fcfcoa.gov.au/fl/pubs/icl-guidelines |
 | Guide for ICLs in the Evatt List | 10 June 2025 | New | fcfcoa.gov.au/fl/resources/publications/lhp-guide-icl |
 | FCFCOA (Family Law) Rules 2021 | Compilation No. 4, 10 June 2025 (F2025C00594) | Amendment (2025 Measures No. 1) Rules 2025 (F2025L00638), 193 items, for FLAA 2024 commencement. No later amendment registered. | legislation.gov.au/F2021L01197/latest/versions; fcfcoa.gov.au "updates to profession" |
 | Legal Profession Uniform Conduct (Barristers) Rules 2015 | 4 March 2022 to date | Amendment Rule 2022 (r 123, r 125). No amendment since. (CPD (Barristers) Rules amended from 1 April 2026 — mandatory Equality and Wellbeing category — not a conduct rule.) | legislation.nsw.gov.au sl-2015-0243; legalservicescouncil.org.au "Recent changes" |
