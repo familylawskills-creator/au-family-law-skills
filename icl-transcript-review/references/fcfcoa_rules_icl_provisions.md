@@ -51,7 +51,7 @@ A child must not give evidence, be called, or swear an affidavit without leave; 
 Undertakings to the court must be in writing, signed, filed (or recorded on the record and reduced to writing as directed). An ICL-proposed undertaking that is never filed has no effect. → Framework 6.5.
 
 ## Part 12 — Costs
-- s 117 FLA governs; r 12.xx (current numbering) addresses costs applications. An application for parties to contribute to the ICL's costs requires the r 3.11 costs statement. See *Winston & Winston* [2026] FedCFamC1A 88 (costs ordered against a mother whose conduct prevented the ICL performing the statutory function; application against the father dismissed). → Framework 7.4.
+- From 10 June 2025, FLA Part XIVC governs: s 114UB (costs generally) and s 114UC (costs of the independent children's lawyer). Before that date, s 117. Chapter 12 of the Rules addresses costs applications; check the rule number in the current compilation. An application for parties to contribute to the ICL's costs requires the r 3.11 costs statement. See *Winston & Winston* [2026] FedCFamC1A 88 (costs ordered against a mother whose conduct prevented the ICL performing the statutory function; application against the father dismissed). → Framework 7.4.
 
 ---
 
