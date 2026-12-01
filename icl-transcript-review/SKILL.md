@@ -25,7 +25,7 @@ Read `references/compliance_framework.md` before any analysis — it is the chec
 |---|---|
 | `references/compliance_framework.md` | Always. The 8-domain obligations matrix with citation targets and observability notes. |
 | `references/fla1975_s68la.md` | Quoting or applying s 68LA (verbatim text, current compilation). |
-| `references/icl_guidelines_2024_key_paras.md` | Pinpointing Guidelines paragraphs (role, meeting the child, views, reports, settlement, interim hearings, discharge). |
+| `references/icl_guidelines_2024_key_paras.md` | Pinpointing Guidelines paragraphs (role, meeting the child, views, reports, settlement, interim hearings, discharge). Every Guidelines paragraph number in a finding must be checked against this file or the live page. |
 | `references/fcfcoa_rules_icl_provisions.md` | Procedural compliance: r 3.11 and the rules it activates (1.04, 2.27, 6.01, 6.27, 8.10, 10.18). |
 | `references/conduct_rules_crosswalk.md` | Mapping a finding to the Barristers Rules **or** the Solicitors' Conduct Rules (they differ in numbering; the ICL's status decides which applies). |
 | `references/case_law.md` | A finding turns on interpretation (exceptional circumstances, weight of views, discharge, costs against an ICL). |
@@ -75,14 +75,14 @@ Each finding needs: the exact quote (speaker, page/line), the provision (subsect
 
 Pay particular attention to the conduct most often found in transcripts and most often missed:
 
-- Submissions contrary to the child's expressed views without telling the court what the views are and why the ICL departs from them (s 68LA(5)(b); Guidelines 7.10).
+- Submissions contrary to the child's expressed views without telling the court what the views are and why the ICL departs from them (s 68LA(5)(b); Guidelines 7.10.1, 7.10.4).
 - Significant matters in a family report or expert report not drawn to the court's attention, or drawn selectively (s 68LA(5)(c)).
-- Alignment with one party: adopting a party's proposed orders without independent analysis, echoing a party's characterisations, declining to test a party's evidence that bears on risk (s 68LA(5)(a); Guidelines 4, 6.3).
-- A proposed settlement or consent position that significantly departs from what the evidence suggests is in the child's best interests, not flagged to the court (Guidelines 3.1(h), 7.12).
-- Risk not raised: family violence, s 102NA cross-examination protection, interim safety (Guidelines 7.5, 7.11).
+- Alignment with one party: adopting a party's proposed orders without independent analysis, echoing a party's characterisations, declining to test a party's evidence that bears on risk (s 68LA(5)(a); Guidelines 3.1 items 1 and 4, 6.1).
+- A proposed settlement or consent position that significantly departs from what the evidence suggests is in the child's best interests, not flagged to the court (Guidelines 3.1 item 8, 7.11.4, 7.12.10).
+- Risk not raised: family violence, s 102NA cross-examination protection, interim safety (Guidelines 5.3, 5.6, 5.7, 7.11).
 - Relying on "exceptional circumstances" to not meet the child without putting it to the court before final orders (s 68LA(5B)(c), (5D)).
 - Misleading or incomplete statements to the court, or failure to correct them (Barristers rr 24–26 / ASCR rr 19.1–19.2); failure to disclose contrary authority or legislation (Barristers r 29 / ASCR r 19.6–19.8).
-- Not presenting available evidence or subpoenaed material at an interim hearing where the ICL has unrestricted production-subpoena capacity (r 6.27(2)–(4); Guidelines 7.11).
+- Not presenting available evidence or subpoenaed material at an interim hearing where the ICL has unrestricted production-subpoena capacity (r 6.27(2)–(4); Guidelines 7.11.1).
 - Acting after the appointment has ceased, or without a current order (r 3.11(1), (5)).
 
 Conduct by *other* lawyers belongs in the report only where it bears on the ICL (e.g. a party's failure to serve the ICL under r 2.27(3)(b) explains why the ICL lacked a document — that counts for the ICL, not against).
