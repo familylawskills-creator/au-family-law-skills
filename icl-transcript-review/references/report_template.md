@@ -37,7 +37,7 @@ Overall: [two sentences — what the ICL did well; where the material shortfalls
 
 | # | Obligation | Source | Citation | Classification | Note |
 |---|---|---|---|---|---|
-| 1.1 | Form an independent view | s 68LA(2)(a); G 4.1 | T 12.5–12.20 (Ms X) | Concern | ICL adopted the father's proposed orders "as a sensible way forward" without reference to the Child Impact Report's contrary observations at [3.4]. |
+| 1.1 | Form an independent view | s 68LA(2)(a); G 3.1 item 1 | T 12.5–12.20 (Ms X) | Concern | ICL adopted the father's proposed orders "as a sensible way forward" without reference to the Child Impact Report's contrary observations at [3.4]. |
 | … | | | | | |
 
 One row per obligation examined. Keep rows short; the detail goes in §4.
