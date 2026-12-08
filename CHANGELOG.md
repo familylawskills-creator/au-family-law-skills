@@ -2,6 +2,16 @@
 
 Changes to the skills in this repository, newest first.
 
+## 8 December 2026
+
+### party-solicitor-conduct-review
+Lessons from a reply letter to a regulator drafted with this skill:
+- **New Step 7: stress-test every ground before writing.** Five checks: who actually did the act; whether the ground survives the complainant's own concessions; whether the document says what the ground needs; the innocent explanation; and whether the dates and counts work.
+- Each ground is now graded Strong, Arguable or Weak. Strong grounds lead. The skill tells the user which grounds are Weak and recommends leaving them out.
+- Where the document shows another person did the act, the ground against the named solicitor becomes a supervision ground (ASCR rule 37.1) or a separate respondent.
+- Four new entries under "Common failure modes to avoid".
+- "Write the report" is now Step 8.
+
 ## 1 December 2026
 
 ### icl-transcript-review

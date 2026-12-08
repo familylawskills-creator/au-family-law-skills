@@ -95,14 +95,32 @@ Keep the three distinct in the report: a Rules breach supports (1) and may suppo
 
 When a finding depends on how a provision is read (what counts as misleading, the scope of the Harman undertaking, what full and frank disclosure requires, whether costs can be ordered against a lawyer, the limits of advocate's immunity), consult Appendix F and run one targeted web search for anything newer (search FCFCOA and NSWCATOD decisions for the provision number). Cite the authority with its medium-neutral citation. Do not pad with authority the finding does not need.
 
-### Step 7: Write the report
+### Step 7: Stress-test every ground before writing
+
+A ground is only as strong as its weakest link, and a regulator will find that link first. Run these five checks on each Breach and Concern. Record the result, because it decides the order of the grounds and which ones are dropped.
+
+1. **Who did the act?** Name the person who sent the email, signed the letter or stood up in court, from the document itself. If that person is not the solicitor complained about, the ground does not attach to them as it stands. Either reframe it as a supervision ground (ASCR rule 37.1, a solicitor with designated responsibility for the matter; Uniform Law ss 34 and 35 for a principal), or name the other person as a separate respondent (Appendix B, "Naming every respondent"), or drop it. Check dates of leave, handover and file carriage before deciding. Invented example: the letter complained of was sent on 3 March by an employed solicitor while the principal was on leave; the ground against the principal is supervision, not the sending.
+2. **Does it survive the complainant's own concessions?** List every point the user has accepted or withdrawn (in this letter or an earlier one) and read each ground against that list. A ground that complains of something the user has conceded was permitted contradicts itself. Narrow it to the part the concession does not cover, and say in one sentence what that part is. Invented example: the user accepts that an order allowed a document to go to a named lender; a ground about a later copy to the same lender fails, but a ground about a copy to a stranger to the order survives.
+3. **Does the document say what the ground needs?** Read the exact words relied on. A filed document that says a party "alleges" something does not assert it as fact. A statement cannot mislead a person who already had the true position; note who knew what, and when. Rule 19.1 needs the court to have been misled or at real risk of it; rule 34.1.1 needs both limbs (grossly exceeds the client's rights, and misleads or intimidates).
+4. **What is the innocent explanation?** State the most likely one in a sentence (oversight, instructions, firm practice, cost) and say what in the documents answers it. If nothing answers it, the finding is a Concern, not a Breach.
+5. **Do the dates work?** Every enclosure must be dated on or before the letter. Every "x months after" and every count of documents, orders or pages must be re-added from the source.
+
+Then grade each ground **Strong**, **Arguable** or **Weak**:
+
+- **Strong**: the act is the respondent's own, the document says it in terms, no concession cuts across it, and the innocent explanation is answered by a document.
+- **Arguable**: one of those is missing or depends on something only the solicitor's file can show.
+- **Weak**: two or more are missing, or the ground depends on reading a document against its own words.
+
+Lead with the Strong grounds. Keep an Arguable ground only if it is framed as a question for the regulator to put to the solicitor. Tell the user plainly which grounds are Weak and recommend leaving them out, because a weak allegation of misleading the court or the regulator can cost the credibility of the strong grounds beside it. The user decides; if a Weak ground stays in, it goes last and is worded as a request to consider, not an assertion.
+
+### Step 8: Write the report
 
 Use Appendix H. The structure is fixed because the user reuses these reports as the spine of complaints and submissions:
 
 1. **Matter context**: proceeding, event or documents reviewed, solicitor (confirmed) and whose lawyer, counsel if briefed, Legal Aid or private, standards applied with versions and currency confirmation.
 2. **Summary verdict**: per domain, counts of compliant, breach, concern and not observable, and a two-sentence overall assessment.
 3. **Findings table**: one row per obligation examined, with the consequence column (court, disciplinary, civil, none).
-4. **Critical findings**: the three to five strongest items, each with the full quote, the provision, the seriousness classification and why it matters.
+4. **Critical findings**: the three to five strongest items in order of the Step 7 grade, each with the full quote, the provision, the seriousness classification, the grade (Strong or Arguable) and why it matters. Weak items are listed separately with the reason, not presented as grounds.
 5. **Gaps and next steps**: what the source cannot show and what would resolve it (the solicitor's file under Uniform Law section 371 or a complaint, the court file, the trust ledger, further transcript days, a costs assessment under Part 4.3).
 6. **Sources**: every document and authority relied on.
 
@@ -118,6 +136,10 @@ Deliverable format follows the user's stated preferences. Unless the user asks f
 - **Applying today's rule to yesterday's conduct.** Use the compilation in force at the date of the conduct; the ASCR changed on 1 July 2026 and the Family Law Act on 6 May 2024 and 10 June 2025.
 - **Inflating seriousness.** A single lapse is section 296, not section 297. Say which and why.
 - **Over-estimating a complaint about the other side's lawyer.** Read "Prospects: the other side's lawyer" in Appendix B and give the user the likely outcome before drafting. A well-documented ground can still be closed at preliminary assessment without the lawyer being asked to respond.
+- **A ground pinned on the wrong person.** If the document shows someone else sent it, the named solicitor's ground is supervision or nothing (Step 7, check 1).
+- **A ground the user has already conceded away.** Read every ground against the concessions before it goes in (Step 7, check 2).
+- **A weak ground left beside strong ones.** Grade every ground and say which to drop (Step 7).
+- **An enclosure dated after the letter.** Check every date before the letter is finalised (Step 7, check 5).
 - **Two lawyers in one complaint.** A supervision or principal ground is a separate respondent. Lodge and track it separately (Appendix B, "Naming every respondent").
 - **Citing the wrong Uniform Law section.** Itemised bills are s 187, not s 194. Non-compliance with a notice is s 298(h), not s 298(f). Withdrawal of trust money is s 144; holding and disbursing is s 138. There is no client-confidentiality section; s 468 is witness non-compellability.
 - **Over-counting.** One act can breach several provisions; report it once with all the provisions, not three times.
