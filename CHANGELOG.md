@@ -4,6 +4,9 @@ Changes to the skills in this repository, newest first.
 
 ## 9 December 2026
 
+### Downloads
+- The skills are now also published as a release with one file, `au-family-law-skills.zip`. The download links in README.md, GETTING-STARTED.md and USER-MANUAL.md point to the latest release. The Code button and Download ZIP still work.
+
 ### report-pseudonymiser (new skill)
 - Makes a pseudonymised copy of a report or court document and a separate private key. Every person, firm, school, service and place name is replaced with a consistent invented one; dates of birth, file numbers, phone numbers, emails and links are removed; scanned pages are swapped for a note; page and paragraph numbers stay the same.
 - Three scripts for PDF files: one makes the copy, one checks that no real name is left in the text, the metadata or the file contents, and one writes the key as a Word file. All examples and the map template are invented.

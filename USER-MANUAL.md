@@ -15,7 +15,7 @@ Before you start, read [DISCLAIMER.md](DISCLAIMER.md). These skills are a review
 
 ### Step 1. Download the zip
 
-Open the [repository page](https://github.com/familylawskills-creator/au-family-law-skills). Press **Code**, then **Download ZIP**. Or skip the buttons and use this [direct download link](https://github.com/familylawskills-creator/au-family-law-skills/archive/refs/heads/main.zip).
+Open the [repository page](https://github.com/familylawskills-creator/au-family-law-skills). Press **Code**, then **Download ZIP**. Or skip the buttons and use this [direct download link](https://github.com/familylawskills-creator/au-family-law-skills/releases/latest/download/au-family-law-skills.zip).
 
 ![Illustration of a web page listing the skill folders, with the Code button and the Download ZIP menu item circled](01-download-zip.png)
 

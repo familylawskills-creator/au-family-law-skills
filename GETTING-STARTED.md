@@ -7,7 +7,7 @@ Pick the part that matches your AI: part 1A for Claude, part 1B for any other AI
 **Prefer pictures?** The [user manual](USER-MANUAL.md) shows every step with an illustration.
 
 ## 1A. Install on Claude
-1. [Download this repository as a zip](https://github.com/familylawskills-creator/au-family-law-skills/archive/refs/heads/main.zip) and unzip it.
+1. [Download this repository as a zip](https://github.com/familylawskills-creator/au-family-law-skills/releases/latest/download/au-family-law-skills.zip) and unzip it.
 2. In Claude, open **Settings, then Capabilities, then Skills** and upload the skill folders you want. (Menu names may change; check Claude's help centre if you cannot find it.)
 3. Start a new chat. Claude loads a skill automatically when your request matches it, or you can name it: "Use the family-orders-compliance-check skill".
 
@@ -15,7 +15,7 @@ Pick the part that matches your AI: part 1A for Claude, part 1B for any other AI
 
 Other AI tools have no "install skill" button, or have their own version of one. You give the AI the skill file in a chat instead.
 
-1. [Download this repository as a zip](https://github.com/familylawskills-creator/au-family-law-skills/archive/refs/heads/main.zip) and unzip it.
+1. [Download this repository as a zip](https://github.com/familylawskills-creator/au-family-law-skills/releases/latest/download/au-family-law-skills.zip) and unzip it.
 2. Open the folder for the skill you want (see the table in part 2).
 3. Start a **new chat** in your AI.
 4. Upload the `SKILL.md` file from that folder. If the folder has a `references` folder, upload every file in it as well.
