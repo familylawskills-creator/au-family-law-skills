@@ -1,0 +1,42 @@
+{
+  "_comment": "INVENTED EXAMPLE. Replace every entry. Keep this file private: it is the key.",
+  "report_kind": "single expert report",
+  "prepared_date": "01/02/2030",
+  "prepared_for": "Jordan Example",
+  "source_description": "single expert report dated 3 March 2029, court copy",
+  "output_title": "Single expert report: pseudonymised copy",
+  "groups": [
+    {"title": "The family", "entries": [
+      {"real": "Pemberton", "pseudo": "Hadley"},
+      {"real": "Priya", "pseudo": "Paula", "variants": ["Pria"]},
+      {"real": "Dominic", "pseudo": "Desmond"},
+      {"real": "Dom", "pseudo": "Des"},
+      {"real": "Elsie", "pseudo": "Edith"}
+    ]},
+    {"title": "Relatives and household", "entries": []},
+    {"title": "Other people named by the parties", "entries": []},
+    {"title": "Treating practitioners and teachers", "entries": []},
+    {"title": "The expert and the expert's office", "entries": [
+      {"real": "Renshaw", "pseudo": "Rowland"}
+    ]},
+    {"title": "Lawyers and judicial officers", "entries": []},
+    {"title": "Schools, services and employers", "entries": []},
+    {"title": "Places", "entries": [
+      {"real": "Wattle Creek", "pseudo": "Fern Gully"}
+    ]}
+  ],
+  "identifiers": [
+    {"label": "Court file number", "real": "TEST1234/2029", "pseudo": "TEST0000/2029"},
+    {"label": "The expert's ABN", "real": "12 345 678 901", "pseudo": "00 000 000 000"}
+  ],
+  "identifier_notes": [],
+  "remove_pages": [
+    {"pages": "5", "note": "scanned letter of instruction. Removed from this pseudonymised copy because names in a scanned image cannot be replaced.", "reason": "scanned letter of instruction (names in a scanned image cannot be replaced)."}
+  ],
+  "remove_images_on_pages": ["1"],
+  "not_changed": [
+    "Ages, occupations, ethnic and cultural background, countries, and the dates of events.",
+    "Names of programs and services of a general kind."
+  ],
+  "technical_notes": []
+}

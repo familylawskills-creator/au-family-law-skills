@@ -4,6 +4,11 @@ Changes to the skills in this repository, newest first.
 
 ## 9 December 2026
 
+### report-pseudonymiser (new skill)
+- Makes a pseudonymised copy of a report or court document and a separate private key. Every person, firm, school, service and place name is replaced with a consistent invented one; dates of birth, file numbers, phone numbers, emails and links are removed; scanned pages are swapped for a note; page and paragraph numbers stay the same.
+- Three scripts for PDF files: one makes the copy, one checks that no real name is left in the text, the metadata or the file contents, and one writes the key as a Word file. All examples and the map template are invented.
+- The skill says plainly that a pseudonymised copy is still the document: a court's limit on who may have a report applies to the copy too.
+
 ### single-expert-report-review
 - After testing Step 1D on a fictional report with three AI tools: the reading guide test is now a named section of the formal review, so it cannot be skipped without leaving a visible gap; any fact found in the part the note says can be left must be named in the Step 1D result; and the skill now says two of the three results can apply together.
 - **New Step 1D: test the author's own reading guide.** Where a report tells the reader which sections to read and which section is "the data", the skill now checks that note against how the report is built: section sizes, every cross-reference, where the source material sits, whether each main opinion can be traced to its fact, and what a reader who follows the note would miss.

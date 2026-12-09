@@ -30,6 +30,7 @@ They are written for the Federal Circuit and Family Court of Australia (FCFCOA).
 | `icl-transcript-review` | Reviews an Independent Children's Lawyer's conduct |
 | `party-solicitor-conduct-review` | Reviews a solicitor's conduct for a regulator or costs complaint |
 | `complaint-letter-format` | A format for complaints and submissions to regulators |
+| `report-pseudonymiser` | Makes a pseudonymised working copy of a report or court document, with a separate private key |
 
 ## Using another AI (ChatGPT, Gemini, Grok and others)
 
