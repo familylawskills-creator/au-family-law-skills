@@ -209,6 +209,30 @@ Where the report has a tick-box or checklist of sources, treat an unticked item 
 ### Step 1C — Reconcile the date of every alleged incident
 List every incident or event the report dates (an alleged assault, a separation, a police attendance, an order, a notification). For each, find the date given in the filed documents: affidavits, notices of risk, agency responses and orders. Record the report's date with its paragraph, the filed date with its source, and whether they agree. Check the year as well as the day and month. A wrong date is not a typing matter where it changes meaning, for example where it moves an event to the other side of the separation, an order or a child's birth. Grade a mismatch Critical where the main risk allegation or an opinion rests on it, Notable where it bears on the history, and Minor otherwise. Do not decide which date is right: say the two differ and ask for the source document.
 
+### Step 1D — Test the author's own reading guide
+Some reports tell the reader how to read them: which sections to read, which to leave, and which section holds "the data". Test that note against how the report is actually built. Run this step whenever the report has such a note, in any track. If it has none, record "no reading guide" and move on.
+
+1. **Quote the guide.** Give its exact words and page. List the sections it says to read, the sections it says can be left, and what it calls each one (for example "data", "opinion").
+2. **Map the sections.** From the parsed report (Step 1), give each section's paragraph range, word count and share of the whole.
+3. **Count the cross-references.** Find every "paragraph X", "Section X", "above", "below", "as discussed" and similar. Record each as from-section to to-section, in a table. Note separately any stock sentence repeated through a section that points forward or back.
+4. **Find where the source material sits.** For each kind of source the opinion uses (what a person told the author, questions the author asked, agency and police records, affidavits, videos, supervision reports, named tests), count the paragraphs in each section that contain it. Say the counts are by text search and list the search terms.
+5. **Trace the main opinions.** For each main opinion and recommendation, find the fact it rests on. Record which section that fact is in and whether the opinion gives a pointer to it.
+6. **Check the section the guide says can be left.** List anything a reader who follows the guide would not see: a fact that qualifies or cuts against an opinion, a party's denial or explanation, a limitation, a comment by the author, or a different version of an event from the one the opinion uses. Where the opinion section restates something from that section, compare the two wordings and record any difference.
+7. **Look for signs of template text.** A drafting note left in brackets, the author saying they are unsure what an earlier passage refers to, or the same guide wording in another report by the same author (only if the user holds one and may use it).
+
+State one result, with the numbers:
+- **The guide matches the report.** The section called data holds the data, and the opinions point to it or restate it accurately.
+- **The guide is workable as advice but wrong as a description.** The sections it says to read stand alone, but the section it calls data does not hold the material the opinion rests on, and the opinion gives no pointers. Safest wording: "the report describes a structure it does not have". The reader cannot check an opinion against its data, because the report never says where the data is. Grade Notable (r 7.22(2)(c) facts, matters and assumptions underlying each opinion; PPG11 §4.2.8 opinion delineated from fact).
+- **A reader who follows the guide would miss something material.** Item 6 found a fact, denial, limitation or different wording that bears on an opinion. Grade Notable, and Critical where it detracts from an opinion on risk or from the main recommendation (r 7.18(3)(d)).
+
+Limits, to be stated in the output:
+- This is a method point. It goes to weight, to a clarification question and to cross-examination. It is not proof of dishonesty or bias, and an expert may set out fact and opinion together. Do not write "deliberately" or "designed to". If the word "misleading" is used, say it means inaccurate and unhelpful.
+- A count of no cross-references shows a tracing gap only. The result in the third bullet needs item 6.
+- It is not a conduct ground for a regulator by itself. Use it in a complaint only where a specific fact was left out or misstated, and frame that fact as the ground.
+- For Track A cite the Australian Standards of Practice and the profession code (for a social worker AASW Code 5.5.6) in place of r 7.22 and r 7.18, and remember written questions need leave.
+
+What it is used for: tell the user and the lawyer which sections must be read in full whatever the guide says; add a clarification question asking the author to identify, for each named opinion, the paragraphs of the data section relied on; and note a cross-examination question in the form "Where in Section [x] is the account you rely on at paragraph [y]?". Invented example: a report says to read Sections 1, 3 and 4 and to treat Section 2 as the data; Section 2 is 12% of the words, Sections 3 and 4 never cite a paragraph of Section 2, and 40 of the 46 paragraphs recording what people told the author are in Section 3. Result: workable as advice, wrong as a description.
+
 ### Step 2 — Run the checklist (five domains, below)
 Score every item **Compliant / Partial / Non-compliant / Not assessable**. Every Partial or Non-compliant finding must carry a short quote from the report (explicit paragraph or section-and-page reference per Writing convention 1) and the exact rule, section or PPG clause.
 
@@ -268,6 +292,7 @@ One or more per Critical/Notable finding: clarification only, non-vexatious, no 
 - Incompleteness or inaccurate/incomplete research flagged (r 7.18(3)(e)(ii))
 - Not an advocate (PPG3 §4.3)
 - Opinion delineated from fact; reasoning explained (PPG11 §4.2.8)
+- Any note on how to read the report matches how the report is built (Step 1D): the section called data holds the data, and each opinion can be traced to it (r 7.22(2)(c); PPG11 §4.2.8)
 - No draft shown; opinion not altered at a party's request (PPG11 §4.2.11). A change of opinion after the report is given must be notified in writing (r 7.18(5): to the instructing party, or for a court-appointed expert to the Registry Manager and each party); the rule says "written notice", not "supplementary report", so cite PPG11 for the supplementary report point
 - No disparaging comment on other professionals (PPG11 §6.3)
 - No conflict of interest; treating role disclosed (PPG11 §4.3, §6.4; r 7.01(1)(a))

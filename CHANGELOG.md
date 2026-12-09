@@ -2,6 +2,14 @@
 
 Changes to the skills in this repository, newest first.
 
+## 9 December 2026
+
+### single-expert-report-review
+- **New Step 1D: test the author's own reading guide.** Where a report tells the reader which sections to read and which section is "the data", the skill now checks that note against how the report is built: section sizes, every cross-reference, where the source material sits, whether each main opinion can be traced to its fact, and what a reader who follows the note would miss.
+- Three results: the guide matches; the guide is workable as advice but wrong as a description; or a reader following it would miss something material.
+- Stated limits: a method point going to weight and questions, not proof of dishonesty or bias, and not a regulator ground by itself.
+- One new item in Domain 3.
+
 ## 8 December 2026
 
 ### party-solicitor-conduct-review
