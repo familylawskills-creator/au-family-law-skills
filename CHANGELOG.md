@@ -5,6 +5,7 @@ Changes to the skills in this repository, newest first.
 ## 9 December 2026
 
 ### single-expert-report-review
+- After testing Step 1D on a fictional report with three AI tools: the reading guide test is now a named section of the formal review, so it cannot be skipped without leaving a visible gap; any fact found in the part the note says can be left must be named in the Step 1D result; and the skill now says two of the three results can apply together.
 - **New Step 1D: test the author's own reading guide.** Where a report tells the reader which sections to read and which section is "the data", the skill now checks that note against how the report is built: section sizes, every cross-reference, where the source material sits, whether each main opinion can be traced to its fact, and what a reader who follows the note would miss.
 - Three results: the guide matches; the guide is workable as advice but wrong as a description; or a reader following it would miss something material.
 - Stated limits: a method point going to weight and questions, not proof of dishonesty or bias, and not a regulator ground by itself.
