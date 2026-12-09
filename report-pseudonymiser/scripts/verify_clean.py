@@ -76,6 +76,14 @@ def main():
             msg = "file contents: '%s' is still stored in the file" % t
             if not any(("'%s'" % t) in h for h in hits):
                 hits.append(msg)
+    file_no = re.compile(r"(?<![A-Za-z0-9])(?:[A-Z]{2,4}\s?\d{1,6}\s?(?:/|of)\s?(?:19|20)\d{2}|"
+                         r"(?:19|20)\d{2}/\d{5,8})(?![A-Za-z0-9])")
+    for page in doc:
+        for found in file_no.findall(page.get_text()):
+            digits = re.sub(r"(?:19|20)\d{2}$|^(?:19|20)\d{2}/", "", re.sub(r"[^0-9/]", "", found)).strip("/")
+            if digits.strip("0"):
+                look.append("page %d: '%s' looks like a court file number that is not in the map"
+                            % (page.number + 1, found))
     scans = [p.number + 1 for p in doc if len(p.get_text("words")) < 15 and p.get_image_info()]
     if hits:
         print("NOT CLEAN. %d problem(s):" % len(hits))

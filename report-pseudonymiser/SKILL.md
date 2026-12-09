@@ -50,7 +50,7 @@ Build one list of every identifier, sorted into these groups. Use the same headi
 7. **Schools, services and employers**: named schools, child-care centres, clinics, contact centres, employers, businesses.
 8. **Places**: suburbs, towns, streets and named local places tied to the family.
 
-Then list the non-name identifiers: court file number, party initials in the title, dates of birth, telephone numbers, email addresses, web addresses and sharing links, ABNs, provider and registration numbers, post office boxes, street addresses, vehicle registrations, account numbers.
+Then list the non-name identifiers: every court file number in every form it is written (with and without a prefix, with a slash and with "of"), including file numbers from other courts and police or agency reference numbers, party initials in the title, dates of birth, telephone numbers, email addresses, web addresses and sharing links, ABNs, provider and registration numbers, post office boxes, street addresses, vehicle registrations, account numbers.
 
 Rules for the list:
 
@@ -104,6 +104,7 @@ Read what it prints:
 - **`scanned_pages_with_no_text`**: pages it could not search. Go back to Step 4 for each.
 - **`check_these`**: replacements that did not fit the space. Look at those pages. If the text overlaps or is cut off, pick a shorter pseudonym and run again.
 - **`counts`**: any name with a count of 0 was not found. Check its spelling.
+- **`possible_file_numbers_not_in_map`**: anything left in the copy that is shaped like a court file number (for example "ABC1234/2029" or "ABC 1234 of 2029"). The script only reports these; it does not remove them. Add each real one to the map and run again. Ignore a hit that is not a file number.
 
 Gaps appear where a short pseudonym replaced a long name. That is expected and is left alone: closing the gap would move the text and could change a line or page break.
 
@@ -119,7 +120,7 @@ Run:
 python3 scripts/verify_clean.py OUTPUT.pdf MAP.json
 ```
 
-It searches the page text, the metadata and the raw contents of the file for every real name, variant and identifier. "NOT CLEAN" means stop and fix. Lines marked "LOOK" are a name appearing in another letter case, usually an ordinary word; read each one.
+It searches the page text, the metadata and the raw contents of the file for every real name, variant and identifier. "NOT CLEAN" means stop and fix. Lines marked "LOOK" are either a name appearing in another letter case, usually an ordinary word, or something shaped like a court file number that was not in the map; read each one.
 
 Then check by eye, because the script cannot:
 

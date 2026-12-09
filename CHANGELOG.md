@@ -8,6 +8,7 @@ Changes to the skills in this repository, newest first.
 - Makes a pseudonymised copy of a report or court document and a separate private key. Every person, firm, school, service and place name is replaced with a consistent invented one; dates of birth, file numbers, phone numbers, emails and links are removed; scanned pages are swapped for a note; page and paragraph numbers stay the same.
 - Three scripts for PDF files: one makes the copy, one checks that no real name is left in the text, the metadata or the file contents, and one writes the key as a Word file. All examples and the map template are invented.
 - The skill says plainly that a pseudonymised copy is still the document: a court's limit on who may have a report applies to the copy too.
+- Safety net for case numbers: both scripts now report anything left in the copy that is shaped like a court file number and was not listed in the map. A file number is still only replaced when the map lists it.
 
 ### single-expert-report-review
 - After testing Step 1D on a fictional report with three AI tools: the reading guide test is now a named section of the formal review, so it cannot be skipped without leaving a visible gap; any fact found in the part the note says can be left must be named in the Step 1D result; and the skill now says two of the three results can apply together.

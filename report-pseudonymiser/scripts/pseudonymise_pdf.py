@@ -18,7 +18,8 @@ What it does, page by page, without moving any page or paragraph:
 
 It prints, and writes to COUNTS.json, how many times each item was replaced,
 which pages are scans with no text (names there cannot be replaced), and
-which replacements did not fit and need a look.
+which replacements did not fit and need a look. It also reports anything
+left in the copy that is shaped like a court file number and was not in the map.
 
 Needs PyMuPDF:  pip install pymupdf
 """
@@ -41,6 +42,10 @@ DOB = re.compile(
     r"(?:\bDOB\b|\bD\.O\.B\.?|\bdate of birth\b|\bborn(?: on)?\b)[\s:,(]*"
     r"(\d{1,2}(?:st|nd|rd|th)?[\s/.-]+(?:\d{1,2}|[A-Za-z]{3,9})[\s/.,-]+\d{2,4})",
     re.I,
+)
+# Anything shaped like a court file number: "ABC1234/2029", "(P)ABC 1234 of 2029", "2029/00123456".
+FILE_NO = re.compile(
+    r"(?<![A-Za-z0-9])(?:[A-Z]{2,4}\s?\d{1,6}\s?(?:/|of)\s?(?:19|20)\d{2}|(?:19|20)\d{2}/\d{5,8})(?![A-Za-z0-9])"
 )
 
 
@@ -210,6 +215,14 @@ def main():
         if i in image_pages:
             images += remove_images(doc[i])
 
+    # Safety net: report anything that still looks like a court file number.
+    left = []
+    for page in doc:
+        for found in FILE_NO.findall(page.get_text()):
+            digits = re.sub(r"(?:19|20)\d{2}$|^(?:19|20)\d{2}/", "", re.sub(r"[^0-9/]", "", found)).strip("/")
+            if digits.strip("0"):
+                left.append({"page": page.number + 1, "text": found})
+
     title = m.get("output_title", "Report: pseudonymised copy")
     doc.set_metadata({"title": title, "author": "", "subject": "", "keywords": "",
                       "creator": "", "producer": ""})
@@ -221,10 +234,14 @@ def main():
 
     result = {"pages": n_pages, "total_replacements": sum(counts.values()), "counts": counts,
               "pages_replaced_with_note": removed, "images_removed": images,
-              "scanned_pages_with_no_text": scans, "check_these": problems}
+              "scanned_pages_with_no_text": scans, "check_these": problems,
+              "possible_file_numbers_not_in_map": left}
     if counts_path:
         json.dump(result, open(counts_path, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
     print(json.dumps(result, indent=2, ensure_ascii=False))
+    if left:
+        print("\nWARNING: these look like court file numbers and were NOT in the map, so they are still "
+              "in the copy: %s. Add each one to the map and run again." % left, file=sys.stderr)
     if scans:
         print("\nWARNING: pages %s are scans with no text layer. Names on them were NOT replaced. "
               "Remove those pages with a note, or run OCR first." % scans, file=sys.stderr)
