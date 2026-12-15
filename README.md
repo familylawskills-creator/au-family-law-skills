@@ -1,6 +1,6 @@
 # Australian Family Law Self-Help Skills
 
-A set of Claude "skills" that help people in Australian family law matters, whether they represent themselves or have a solicitor, and the lawyers and other professionals involved in those matters, check documents against the law: compliance with court orders and child support agreements, the conduct of lawyers and experts, and how to write a complaint to a regulator.
+A set of Claude "skills" that help people in Australian family law matters, whether they represent themselves or have a solicitor, and the lawyers and other professionals involved in those matters, check documents against the law: compliance with court orders and child support agreements, the conduct of lawyers and experts, and how to write a complaint to a regulator. One skill is for practice instead: rehearsing hard conversations with professionals.
 
 ## What can this help with?
 
@@ -11,6 +11,7 @@ Common questions these skills help you work through, using your own documents:
 - **Did the Independent Children's Lawyer (ICL) do their job properly?** Review an ICL's conduct from a hearing transcript.
 - **Can I complain about a family lawyer in NSW?** Review a solicitor's conduct, costs disclosure and bills, yours or the other side's.
 - **How do I write a complaint to the HCCC, the OLSC or Legal Aid?** Turn findings into a complaint letter a regulator can check line by line.
+- **How do I stay calm when a professional has only heard the other side?** Practise answering harsh questions from a GP, counsellor, school, support worker or report writer, with a score for each answer.
 
 They are written for the Federal Circuit and Family Court of Australia (FCFCOA). Some conduct and complaint rules are specific to New South Wales.
 
@@ -31,6 +32,7 @@ They are written for the Federal Circuit and Family Court of Australia (FCFCOA).
 | `party-solicitor-conduct-review` | Reviews a solicitor's conduct for a regulator or costs complaint |
 | `complaint-letter-format` | A format for complaints and submissions to regulators |
 | `report-pseudonymiser` | Makes a pseudonymised working copy of a report or court document, with a separate private key |
+| `hostile-allegation-response-practice` | Practice for answering family violence allegations put harshly by a professional who has heard only the other parent's side, with each answer scored out of 10 |
 
 ## Using another AI (ChatGPT, Gemini, Grok and others)
 

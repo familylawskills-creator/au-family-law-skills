@@ -19,6 +19,7 @@ People involved in parenting matters in the Federal Circuit and Family Court of 
 | `icl-transcript-review` | The conduct of an Independent Children's Lawyer, from a transcript, judgment or the ICL's own documents |
 | `party-solicitor-conduct-review` | The conduct of a solicitor in FCFCOA proceedings: your own, a former one, or the other party's |
 | `complaint-letter-format` | The layout of a complaint or submission to a regulator or professional body |
+| `hostile-allegation-response-practice` | Practice only: rehearsing answers to family violence allegations put by a professional outside court (a treating practitioner, support worker, school, contact service, caseworker or report writer). It reviews no documents and does not cover sworn evidence |
 
 ## Jurisdiction
 

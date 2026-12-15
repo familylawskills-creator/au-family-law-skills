@@ -45,6 +45,7 @@ How well does it work? In November 2026 the single-expert-report-review skill wa
 | Review the Independent Children's Lawyer | `icl-transcript-review` |
 | Review a solicitor (mine, my former one or the other side's) | `party-solicitor-conduct-review` |
 | Write any of the above up as a complaint | `complaint-letter-format` |
+| Practise answering harsh questions from a professional who has only heard the other parent's side | `hostile-allegation-response-practice` |
 
 ## 3. Get a good result
 1. **Upload the real documents.** The skills cite page and paragraph numbers and will not work from memory or summaries.

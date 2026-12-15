@@ -26,6 +26,7 @@ Where the legal content in these skills came from, when it was last checked, and
 | `icl-transcript-review` | Section 68LA of the Family Law Act 1975 (Cth); Guidelines for Independent Children's Lawyers (2024); FCFCOA (Family Law) Rules 2021; Barristers Rules 2015; Australian Solicitors' Conduct Rules 2015 | 27 October 2026 |
 | `party-solicitor-conduct-review` | Legal Profession Uniform Law (NSW); Uniform General Rules 2015; Australian Solicitors' Conduct Rules 2015; FCFCOA Act 2021 and Rules 2021; Family Law Act 1975 (Cth) | 3 November 2026 |
 | `complaint-letter-format` | A layout guide. It contains almost no law. | Not applicable |
+| `hostile-allegation-response-practice` | A practice exercise with a scoring guide written by the author. It contains no law. It has not been tested with other users or reviewed by a lawyer or psychologist. | Not applicable |
 
 ## How to check a citation yourself
 

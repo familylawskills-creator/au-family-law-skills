@@ -34,6 +34,7 @@ Each skill has its own folder. Inside it, `SKILL.md` is the file for the AI and 
 | Review the Independent Children's Lawyer | `icl-transcript-review` |
 | Review a solicitor (mine, my former one or the other side's) | `party-solicitor-conduct-review` |
 | Write any of the above up as a complaint | `complaint-letter-format` |
+| Practise answering harsh questions from a professional who has only heard the other parent's side | `hostile-allegation-response-practice` |
 
 ![Illustration of the unzipped folder with one skill folder circled, and beside it the two files inside that folder with SKILL.md circled](03-open-skill-folder.png)
 

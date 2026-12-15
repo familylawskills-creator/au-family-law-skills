@@ -2,6 +2,15 @@
 
 Changes to the skills in this repository, newest first.
 
+## 15 December 2026
+
+### hostile-allegation-response-practice (new skill)
+- Practice for a parent answering family violence allegations put harshly by a professional who has heard only the other parent's side: a treating practitioner, family violence worker, school, contact service, caseworker or report writer. The AI plays the professional and asks one question at a time.
+- Each answer is scored out of 10 on six lines (calm, truthful and accurate, no attack, child-focused, brief, facts not opinion), with a cap of 3 for attacking the other parent, giving ground under pressure, shrinking something accepted, or going at the questioner.
+- Limits built in: generic personas only, no restricted documents, no scripted answers, and the worst case level is off unless the user turns it on. All examples are invented.
+- Not tested with other users and not reviewed by a lawyer or psychologist.
+- README.md, GETTING-STARTED.md, USER-MANUAL.md, SCOPE.md and PROVENANCE.md now list the new skill.
+
 ## 9 December 2026
 
 ### Downloads
