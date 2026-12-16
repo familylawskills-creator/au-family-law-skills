@@ -20,6 +20,8 @@ People involved in parenting matters in the Federal Circuit and Family Court of 
 | `party-solicitor-conduct-review` | The conduct of a solicitor in FCFCOA proceedings: your own, a former one, or the other party's |
 | `complaint-letter-format` | The layout of a complaint or submission to a regulator or professional body |
 | `hostile-allegation-response-practice` | Practice only: rehearsing answers to family violence allegations put by a professional outside court (a treating practitioner, support worker, school, contact service, caseworker or report writer). It reviews no documents and does not cover sworn evidence |
+| `report-pseudonymiser` | Making a pseudonymised working copy of a report or court document, with a separate private key. It reviews nothing, and a court's limit on who may have a document applies to the copy too |
+| `family-law-affidavit-writer` | Drafting and checking affidavits, the filing forms and the hearing and trial documents for the FCFCOA, Division 1 and Division 2, checked against the affidavits already filed. Drafting help only: it does not advise on what orders to seek or how property should be divided |
 
 ## Jurisdiction
 

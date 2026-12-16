@@ -14,7 +14,7 @@ Where the legal content in these skills came from, when it was last checked, and
 
 - The dates below are the dates recorded inside each skill when its sources were checked against the official text. Those checks were AI-assisted.
 - No person has independently confirmed every section number, rule number, clause or case citation.
-- The skills cite about 20 court and tribunal decisions. **None has been independently verified.** AI tools sometimes invent cases or attach the wrong point to a real one.
+- The skills cite about 30 court and tribunal decisions. **None has been independently verified.** AI tools sometimes invent cases or attach the wrong point to a real one.
 - Each skill tells the AI to re-check that the law is current before it answers. That check needs web search turned on, and it can still miss a change.
 
 ## Sources and dates, by skill
@@ -27,6 +27,8 @@ Where the legal content in these skills came from, when it was last checked, and
 | `party-solicitor-conduct-review` | Legal Profession Uniform Law (NSW); Uniform General Rules 2015; Australian Solicitors' Conduct Rules 2015; FCFCOA Act 2021 and Rules 2021; Family Law Act 1975 (Cth) | 3 November 2026 |
 | `complaint-letter-format` | A layout guide. It contains almost no law. | Not applicable |
 | `hostile-allegation-response-practice` | A practice exercise with a scoring guide written by the author. It contains no law. It has not been tested with other users or reviewed by a lawyer or psychologist. | Not applicable |
+| `report-pseudonymiser` | A method and three scripts written by the author. It contains no law. Tested on an invented document only. | Not applicable |
+| `family-law-affidavit-writer` | FCFCOA (Family Law) Rules 2021 (Compilation No. 4); Central Practice Direction and Parenting Practice Direction; National Contravention List practice direction; the Court's current forms and affidavit fact sheet; Family Law Act 1975 (Cth); Evidence Act 1995 (Cth); 12 published decisions listed in the skill, most read in part only. Items marked "[Report]" in the skill were not opened. Not tested with other users. | 6 and 7 December 2026 |
 
 ## How to check a citation yourself
 

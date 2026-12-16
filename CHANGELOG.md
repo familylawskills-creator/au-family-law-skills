@@ -2,6 +2,19 @@
 
 Changes to the skills in this repository, newest first.
 
+## 16 December 2026
+
+### family-law-affidavit-writer (new skill)
+- Drafts, restructures or checks an affidavit for the Federal Circuit and Family Court of Australia, Division 1 or Division 2, and builds a register of every affidavit already filed by both sides. Each new paragraph is classed against the register as Same, New, Updated, Corrects or Conflict, and no Conflict may remain.
+- Also covers the filing forms (which documents go with which application, and how to complete each) and hearing and trial documents (outline of case, objections, chronology, tender bundle, trial plan, costs statement, subpoenas, Notice to Admit, offers, financial forms).
+- Style matching: where the user supplies affidavits their own lawyer drafted, the skill writes a short style profile and drafts to it. The form is copied, never the facts, and the current rules win over the earlier style.
+- Limits built in: never supplies facts the user has not given, concessions go in, no restricted or subpoenaed material, every reference checked before delivery. All examples are invented.
+- Items marked "[Report]" in the skill were taken from a research report and not opened. Not tested with other users and not reviewed by a lawyer.
+- README.md, GETTING-STARTED.md, USER-MANUAL.md, SCOPE.md and PROVENANCE.md now list the new skill.
+
+### Lists
+- `report-pseudonymiser` added to the skill tables in GETTING-STARTED.md, USER-MANUAL.md, SCOPE.md and PROVENANCE.md, where it was missing.
+
 ## 15 December 2026
 
 ### hostile-allegation-response-practice (new skill)

@@ -46,6 +46,8 @@ How well does it work? In November 2026 the single-expert-report-review skill wa
 | Review a solicitor (mine, my former one or the other side's) | `party-solicitor-conduct-review` |
 | Write any of the above up as a complaint | `complaint-letter-format` |
 | Practise answering harsh questions from a professional who has only heard the other parent's side | `hostile-allegation-response-practice` |
+| Make a working copy of a report or court document with the names replaced | `report-pseudonymiser` |
+| Draft or check an affidavit, a court form or a hearing document | `family-law-affidavit-writer` |
 
 ## 3. Get a good result
 1. **Upload the real documents.** The skills cite page and paragraph numbers and will not work from memory or summaries.
